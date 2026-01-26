@@ -9,7 +9,11 @@
             Novo Usuário
         </h2>
     </div>
+
     {{-- @include('admin.includes.errors') --}}
+    <x-alert />
+
+    {{-- No longer needed as errors are shown per input field --}}
     <form action="{{ route('users.store') }}" method="POST">
         @include('admin.users.partials.form')
     </form>

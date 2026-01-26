@@ -15,6 +15,7 @@
         </a>
     </div>
 
+    {{-- @include('admin.includes.errors') --}}
     <x-alert />
 
     <div class="p-4 overflow-hidden bg-white shadow-sm dark:bg-gray-800 sm:rounded-lg">
