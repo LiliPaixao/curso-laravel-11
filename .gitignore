@@ -18,3 +18,7 @@ yarn-error.log
 /.idea
 /.vscode
 /.docker
+/.gemini
+/.github
+GEMINI.md
+boost.json

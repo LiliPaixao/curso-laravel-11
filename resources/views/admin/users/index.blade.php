@@ -5,7 +5,7 @@
 @section('content')
     @include('admin.users.partials.breadcrumb')
     <div class="py-1 mb-4">
-        <h2 class="font-semibold text-xl text-gray-800 dark:text-gray-200 leading-tight mb-4">
+        <h2 class="mb-4 text-xl font-semibold leading-tight text-gray-800 dark:text-gray-200">
             Usuários
         </h2>
 
@@ -17,7 +17,7 @@
 
     <x-alert />
 
-    <div class="bg-white dark:bg-gray-800 overflow-hidden shadow-sm sm:rounded-lg p-4">
+    <div class="p-4 overflow-hidden bg-white shadow-sm dark:bg-gray-800 sm:rounded-lg">
         <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
             <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
                 <tr>
@@ -26,7 +26,7 @@
                     <th scope="col" class="px-6 py-4">Ações</th>
                 </tr>
             </thead>
-            <tbody class="text-gray-600 text-sm font-light">
+            <tbody class="text-sm font-light text-gray-600">
                 @forelse ($users as $user)
                     <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
                         <td class="px-6 py-4">{{ $user->name }}</td>

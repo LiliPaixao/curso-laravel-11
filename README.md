@@ -71,3 +71,9 @@ php artisan key:generate
 
 Acesse o projeto
 [http://localhost:8989](http://localhost:8989)
+
+url Laravel
+http://localhost:8000/
+
+phpmyadmin
+http://localhost:8080/index.php?route=/
