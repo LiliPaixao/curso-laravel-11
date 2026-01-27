@@ -1,3 +1,4 @@
+    {{-- @include('admin.includes.errors') --}}
     <x-alert />
     @csrf()
     <div class="mb-5">
