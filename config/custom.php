@@ -2,6 +2,6 @@
 
 return [
     'admins' => [
-        'carlos@especializati.com.br',
+        'cpaixaoliliane+3@gmail.com',
     ]
 ];

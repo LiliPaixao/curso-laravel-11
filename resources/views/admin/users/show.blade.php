@@ -5,19 +5,19 @@
 @section('content')
     @include('admin.users.partials.breadcrumb')
     <div class="py-6">
-        <h2 class="font-semibold text-xl text-gray-800 dark:text-gray-200 leading-tight mb-4">
+        <h2 class="mb-4 text-xl font-semibold leading-tight text-gray-800 dark:text-gray-200">
             Detalhes do Usuário {{ $user->name }}
         </h2>
     </div>
-    <ul class="max-w-md space-y-1 text-gray-500 list-disc list-inside dark:text-gray-400 mb-6">
+    <ul class="max-w-md mb-6 space-y-1 text-gray-500 list-disc list-inside dark:text-gray-400">
         <li>Nome: {{ $user->name }}</li>
         <li>E-mail: {{ $user->email }}</li>
     </ul>
     <x-alert />
 
-    {{-- @can('owner', $user)
+    @can('owner', $user)
         pode deletar
-    @endcan --}}
+    @endcan
 
 
     @can('is-admin')
